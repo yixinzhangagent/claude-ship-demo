@@ -1,0 +1,6 @@
+version: 1
+mode: observe
+rules:
+  - purpose: "Require two people for changes; this demo never automatically approves."
+    paths: ["**"]
+    verdict: { claude: comments, seats: 2 }
